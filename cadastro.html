@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ConectaMal • Plataforma Social</title>
+<link rel="preload" as="image" href="img/logo.webp" imagesrcset="img/logo.webp 1x, img/logo.png 2x">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<header>
+  <div class="container nav" role="navigation" aria-label="Principal">
+    <div class="brand">
+      <img src="img/logo.webp" alt="Logotipo ConectaMal">
+      <strong>ConectaMal</strong>
+    </div>
+    <nav>
+      <a href="index.html" id="nav-home">Início</a>
+      <a href="projetos.html" id="nav-projetos">Projetos</a>
+      <a href="cadastro.html" class="btn" id="nav-cadastro">Cadastre-se</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="card" aria-labelledby="cad-header">
+    <h1 id="cad-header">Cadastro de voluntário(a) / doador(a)</h1>
+    <p>Preencha seus dados abaixo. Os campos marcados com * são obrigatórios.</p>
+
+    <form id="form-cadastro" action="#" method="post" novalidate>
+      <fieldset>
+        <legend>Dados pessoais</legend>
+        <div class="form-group">
+          <label for="nome">Nome completo *</label>
+          <input id="nome" name="nome" type="text" required minlength="3" autocomplete="name" placeholder="Ex.: Maria Silva">
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail *</label>
+          <input id="email" name="email" type="email" required autocomplete="email" placeholder="voce@exemplo.com">
+        </div>
+        <div class="form-group">
+          <label for="cpf">CPF *</label>
+          <input id="cpf" name="cpf" type="text" inputmode="numeric" required pattern="\d{3}\.\d{3}\.\d{3}-\d{2}" placeholder="000.000.000-00">
+          <small class="hint">Formato: 000.000.000-00</small>
+        </div>
+        <div class="form-group">
+          <label for="telefone">Telefone *</label>
+          <input id="telefone" name="telefone" type="tel" inputmode="tel" required
+                 pattern="\(\d{2}\)\s?\d{4,5}-\d{4}" placeholder="(11) 91234-5678">
+        </div>
+        <div class="form-group">
+          <label for="data">Data de nascimento *</label>
+          <input id="data" name="data" type="date" required>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Endereço</legend>
+        <div class="form-group">
+          <label for="endereco">Endereço *</label>
+          <input id="endereco" name="endereco" type="text" required autocomplete="street-address" placeholder="Rua Exemplo, 123">
+        </div>
+        <div class="form-group">
+          <label for="cep">CEP *</label>
+          <input id="cep" name="cep" type="text" inputmode="numeric" required pattern="\d{5}-\d{3}" placeholder="00000-000">
+        </div>
+        <div class="form-group">
+          <label for="cidade">Cidade *</label>
+          <input id="cidade" name="cidade" type="text" required autocomplete="address-level2">
+        </div>
+        <div class="form-group">
+          <label for="estado">Estado *</label>
+          <select id="estado" name="estado" required autocomplete="address-level1">
+            <option value="" selected disabled>Selecione</option>
+            <option>AC</option><option>AL</option><option>AP</option><option>AM</option>
+            <option>BA</option><option>CE</option><option>DF</option><option>ES</option>
+            <option>GO</option><option>MA</option><option>MT</option><option>MS</option>
+            <option>MG</option><option>PA</option><option>PB</option><option>PR</option>
+            <option>PE</option><option>PI</option><option>RJ</option><option>RN</option>
+            <option>RS</option><option>RO</option><option>RR</option><option>SC</option>
+            <option>SP</option><option>SE</option><option>TO</option>
+          </select>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Preferências</legend>
+        <div class="form-group">
+          <label for="atuacao">Área de atuação de interesse</label>
+          <select id="atuacao" name="atuacao">
+            <option>Educação</option>
+            <option>Alimentação</option>
+            <option>Saúde</option>
+            <option>Administração</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte-nos como deseja contribuir"></textarea>
+        </div>
+      </fieldset>
+
+      <p><button class="btn" type="submit">Enviar cadastro</button></p>
+      <small class="hint">Dica: use <span class="kbd">Tab</span> para navegar entre campos.</small>
+    </form>
+  </section>
+</main>
+
+<footer class="container" role="contentinfo">
+  <p>© 2025 ConectaMal — Feito para fins acadêmicos.</p>
+</footer>
+<script src="js/script.js" defer></script>
+
+<script>
+  document.getElementById('nav-cadastro').setAttribute('aria-current','page');
+</script>
+</body>
+</html>

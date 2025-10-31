@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ConectaMal • Plataforma Social</title>
+<link rel="preload" as="image" href="img/logo.webp" imagesrcset="img/logo.webp 1x, img/logo.png 2x">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<header>
+  <div class="container nav" role="navigation" aria-label="Principal">
+    <div class="brand">
+      <img src="img/logo.webp" alt="Logotipo ConectaMal">
+      <strong>ConectaMal</strong>
+    </div>
+    <nav>
+      <a href="index.html" id="nav-home">Início</a>
+      <a href="projetos.html" id="nav-projetos">Projetos</a>
+      <a href="cadastro.html" class="btn" id="nav-cadastro">Cadastre-se</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero card">
+    <div>
+      <h1>Conectamos quem quer ajudar com quem precisa</h1>
+      <p>Organizações sociais, voluntários e doadores em um só lugar. Transparência, impacto e comunidade.</p>
+      <p><a class="btn" href="projetos.html">Conheça os projetos</a></p>
+    </div>
+    <picture>
+      <source srcset="img/hero.webp" type="image/webp">
+      <img src="img/hero.png" alt="Pessoas voluntárias unidas em ação social">
+    </picture>
+  </section>
+
+  <section class="card" aria-labelledby="sobre">
+    <h2 id="sobre">Sobre a organização</h2>
+    <div class="grid">
+      <div class="card-item">
+        <h3>Missão</h3>
+        <p>Promover iniciativas que reduzam desigualdades por meio do voluntariado e de doações responsáveis.</p>
+      </div>
+      <div class="card-item">
+        <h3>Visão</h3>
+        <p>Ser referência em tecnologia social, facilitando parcerias entre pessoas e ONGs locais.</p>
+      </div>
+      <div class="card-item">
+        <h3>Valores</h3>
+        <p>Transparência, respeito, colaboração e responsabilidade com a comunidade.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="contato">
+    <h2 id="contato">Contato</h2>
+    <div class="contact">
+      <div>
+        <h3>E-mail</h3>
+        <p><a href="mailto:contato@conectamalConectamal.org">contato@conectamalConectamal.org</a></p>
+      </div>
+      <div>
+        <h3>Telefone</h3>
+        <p>(11) 98765-4321</p>
+      </div>
+      <div>
+        <h3>Endereço</h3>
+        <p>Av. da Solidariedade, 1000 — São Paulo/SP</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="container" role="contentinfo">
+  <p>© 2025 ConectaMal — Feito para fins acadêmicos.</p>
+</footer>
+<script src="js/script.js" defer></script>
+
+<script>
+  document.getElementById('nav-home').setAttribute('aria-current','page');
+</script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ConectaMal • Plataforma Social</title>
+<link rel="preload" as="image" href="img/logo.webp" imagesrcset="img/logo.webp 1x, img/logo.png 2x">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<header>
+  <div class="container nav" role="navigation" aria-label="Principal">
+    <div class="brand">
+      <img src="img/logo.webp" alt="Logotipo ConectaMal">
+      <strong>ConectaMal</strong>
+    </div>
+    <nav>
+      <a href="index.html" id="nav-home">Início</a>
+      <a href="projetos.html" id="nav-projetos">Projetos</a>
+      <a href="cadastro.html" class="btn" id="nav-cadastro">Cadastre-se</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="card" aria-labelledby="proj-header">
+    <h1 id="proj-header">Projetos sociais em andamento</h1>
+    <p>Participe como voluntário(a) ou contribua financeiramente.</p>
+    <div class="cards">
+      <article class="card-item">
+        <picture>
+          <source srcset="img/projetos/cestas.webp" type="image/webp">
+          <img src="img/projetos/cestas.png" alt="Entrega de cestas básicas">
+        </picture>
+        <h3>Cestas que Alimentam</h3>
+        <p>Distribuição mensal de cestas básicas para famílias em vulnerabilidade.</p>
+      </article>
+      <article class="card-item">
+        <picture>
+          <source srcset="img/projetos/reforco.webp" type="image/webp">
+          <img src="img/projetos/reforco.png" alt="Aulas de reforço comunitárias">
+        </picture>
+        <h3>Reforço na Comunidade</h3>
+        <p>Aulas gratuitas de reforço escolar para crianças do bairro.</p>
+      </article>
+      <article class="card-item">
+        <picture>
+          <source srcset="img/projetos/saude.webp" type="image/webp">
+          <img src="img/projetos/saude.png" alt="Mutirão de saúde preventiva">
+        </picture>
+        <h3>Saúde em Dia</h3>
+        <p>Mutirões de saúde com orientação, aferição de pressão e glicemia.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="como-ajudar">
+    <h2 id="como-ajudar">Como ajudar</h2>
+    <div class="grid">
+      <div class="card-item">
+        <h3>Voluntariado</h3>
+        <p>Inscreva-se para atuar nos projetos. Diversas atividades e horários.</p>
+        <p><a class="btn" href="cadastro.html">Quero ser voluntário</a></p>
+      </div>
+      <div class="card-item">
+        <h3>Doações</h3>
+        <p>Doe alimentos, materiais ou contribuições financeiras.</p>
+        <p>Chave PIX: <strong>doe@conectaMalConectaMal.org</strong></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="container" role="contentinfo">
+  <p>© 2025 ConectaMal — Feito para fins acadêmicos.</p>
+</footer>
+<script src="js/script.js" defer></script>
+
+<script>
+  document.getElementById('nav-projetos').setAttribute('aria-current','page');
+</script>
+</body>
+</html>
